@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Digital Gold $GOLD</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="The Bitcoin Rune that pays its holders in gold."><link rel="canonical" href="https://digitalgold.work/"><meta property="og:url" content="https://digitalgold.work/"><meta property="og:type" content="website"><meta property="og:title" content="Digital Gold $GOLD"><meta property="og:description" content="The Bitcoin Rune that pays its holders in gold."><meta property="og:image" content="https://digitalgold.work/poster.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b1006'/%3E%3Cpath d='M5 23 9 10h14l4 13z' fill='%23f0a02a'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Dip;src:url(diplomata.woff2);font-display:swap}@font-face{font-family:Old;src:url(oldstandard-400.woff2);font-display:swap}@font-face{font-family:Old;font-weight:700;src:url(oldstandard-700.woff2);font-display:swap}@font-face{font-family:Cour;font-weight:700;src:url(courier.woff2);font-display:swap}
+:root{color-scheme:light;--g:#f0a02a;--ink:#1b1006;--hi:#ffd67a}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--g);color:var(--ink);font:18px/1.5 Old,Georgia,serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h2{font:400 clamp(24px,3.7vw,46px)/1.12 Dip,Old,serif;text-wrap:balance}img,video{display:block;max-width:100%}a{color:inherit}
+.band{padding:clamp(48px,6vw,92px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 28px;border:2px solid var(--ink);background:var(--ink);color:var(--hi);font:700 20px/1.1 Old,serif;text-decoration:none;cursor:pointer}.btn.o{background:none;color:var(--ink)}.btn:hover{background:var(--g);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.o:hover{background:var(--ink);color:var(--hi)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.dark :focus-visible{outline-color:var(--hi)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.note{position:relative;padding:clamp(18px,2.6vw,38px) max(3.4vw,18px) clamp(34px,4vw,56px);isolation:isolate}
+#gl{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;font:700 16px/1.2 Cour,monospace;flex-wrap:wrap}nav div{display:flex;gap:22px}nav a{padding:10px 0;font:700 19px Old,serif}
+h1{font:400 clamp(24px,7vw,100px)/1 Dip,Old,serif;text-align:center;margin:clamp(18px,2.4vw,32px) 0 clamp(20px,2.6vw,36px);white-space:nowrap}
+.hero{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(0,1fr);gap:clamp(22px,3vw,48px);align-items:center;max-width:1320px;margin:auto}
+.film{position:relative;border:3px solid var(--ink);padding:7px;background:var(--g);outline:1px solid var(--ink);outline-offset:5px}.film video{width:100%;aspect-ratio:16/9;background:var(--ink)}
+.film button{position:absolute;right:20px;top:20px;min-height:46px;padding:8px 18px;background:var(--ink);color:var(--hi);border:0;font:700 17px Old,serif;cursor:pointer}
+.say p{font-size:clamp(23px,2.35vw,34px);line-height:1.2;font-weight:700;text-wrap:balance}.say .s{font-size:18px;font-weight:400;line-height:1.45;margin-top:16px}.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.say{order:0}.acts .btn{flex:1;padding-inline:10px;white-space:nowrap}nav span{display:none}}
+</style>
+<header class="note"><canvas id="gl" aria-hidden="true"></canvas>
+<nav><span id="blk">Bitcoin Rune 980608:320</span><div><a href="#paid">Payouts</a><a href="#how">How it pays</a><a href="https://x.com/golddigitalbtc" target="_blank" rel="noopener">X</a></div></nav>
+<h1>Digital Gold</h1>
+<div class="hero"><div class="film"><video id="v" src="intro.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Intro film: a short history of gold, from kings to banks to bitcoin"></video><button id="snd">Play with sound</button></div>
+<div class="say"><p>The Bitcoin Rune that pays its holders in gold.</p><p class="s">Every trade feeds a pot. The pot is paid out to everyone holding $20 or more of $GOLD, as tokenized gold.</p><div class="acts"><a class="btn" data-buy target="_blank" rel="noopener">Buy on Etchy</a><button class="btn o" data-ca>Copy contract</button></div></div></div></header>
+
+<style>
+.dark{background:var(--ink);color:var(--hi)}#tot{font:400 clamp(58px,14.5vw,205px)/.95 Dip,Old,serif;color:var(--g);margin:18px 0 14px;font-variant-numeric:lining-nums;white-space:nowrap}
+.sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:2px solid var(--g);margin:28px 0 34px}.sum div{padding:18px 18px 18px 0}.sum div+div{border-left:1px solid #7a5215;padding-left:18px}.sum b{display:block;font-size:clamp(25px,3.1vw,42px);line-height:1.1;color:var(--g)}.sum span{font-size:17px}
+table{width:100%;border-collapse:collapse;font-size:clamp(16px,1.7vw,20px)}th{text-align:left;font-weight:400;padding:8px 10px 8px 0;border-bottom:1px solid var(--g)}td{padding:13px 10px 13px 0;border-bottom:1px solid #4b3210}td:nth-child(2){font-weight:700;color:var(--g)}th:last-child,td:last-child{text-align:right;padding-right:0}
+.foot{display:flex;justify-content:space-between;gap:12px 30px;flex-wrap:wrap;margin-top:22px;font-size:17px}
+@media(max-width:700px){.sum{grid-template-columns:1fr 1fr}.sum div:nth-child(3){border-left:0;padding-left:0}.sum div:nth-child(n+3){border-top:1px solid #7a5215}}
+</style>
+<section class="band dark" id="paid"><div class="in"><h2>Paid to holders so far</h2><div id="tot">$1,365</div><p id="when">Reading taken 27 December 2026</p>
+<div class="sum"><div><b id="gld">3.9967</b><span>GLDx, tokenized gold</span></div><div><b id="btc">0.00066083</b><span>BTC, to holders on Bitcoin</span></div><div><b id="wal">134</b><span>wallets paid</span></div><div><b id="rnd">9</b><span>payouts</span></div></div>
+<table><thead><tr><th>Date</th><th>Paid out</th><th>Holders</th></tr></thead><tbody id="led"></tbody></table>
+<div class="foot"><span>Figures come from Etchy. Dollar value uses the current price.</span><span><a data-buy target="_blank" rel="noopener">See it on Etchy</a> &nbsp; <a href="https://solscan.io/account/BHmQL25aX2HhY2o6zrdJAVomzfkPGH9TAzpYSW1hoWVo" target="_blank" rel="noopener">Payout wallet on Solscan</a></span></div></div></section>
+
+<style>
+.how{padding-top:0!important}.how>img{width:calc(100% + max(10vw,36px));max-width:none;margin-inline:calc(-1*max(5vw,18px));height:clamp(200px,34vw,470px);object-fit:cover;border-bottom:3px solid var(--ink)}
+.how h2{margin:clamp(32px,4.5vw,60px) 0 28px}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3vw,46px)}.three h3{font-size:clamp(25px,2.6vw,35px);line-height:1.1;margin-bottom:10px;border-top:3px solid var(--ink);padding-top:16px}
+@media(max-width:760px){.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band how" id="how"><img src="vault.jpg" alt="Engraving of a United States vault stacked with gold bars, around 1935"><div class="in"><h2>How the gold gets to you</h2><div class="three">
+<div><h3>Somebody trades</h3><p>Every buy and sell of $GOLD carries a 1.25% fee. Most of it, 0.75%, belongs to holders.</p></div>
+<div><h3>The pot fills</h3><p>Once about $200 is waiting, a payout goes out. No trading means no pot, so quiet days pay nothing.</p></div>
+<div><h3>Gold arrives</h3><p>If you hold $20 or more, GLDx lands in your Solana wallet. Hold it as a Rune on Bitcoin and you're paid in BTC, counted double.</p></div></div></div></section>
+
+<style>
+.time{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:34px}.time img,.gen{width:100%;aspect-ratio:1;border:2px solid var(--g);object-fit:cover}.gen{display:flex;align-items:center;padding:10%;font:700 clamp(13px,1.15vw,16px)/1.45 Cour,monospace;color:var(--g)}.time h3{font:400 clamp(20px,1.9vw,27px)/1.1 Dip,Old,serif;color:var(--g);margin:16px 0 6px}.time p{font-size:17px;line-height:1.4}
+@media(max-width:900px){.time{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,18px));padding-inline:max(5vw,18px)}.time>div{flex:0 0 min(68vw,270px);scroll-snap-align:center}}
+</style>
+<section class="band dark"><div class="in"><h2>People have always been like this</h2><div class="time" tabindex="0" aria-label="Timeline">
+<div><img src="king.jpg" alt="Engraving of Tutankhamun's coffin"><h3>1323 BC</h3><p>Egypt buries a teenage king in more gold than he could ever spend.</p></div>
+<div><img src="front-page.jpg" alt="Engraving of a Seattle front page reading Gold! Gold! Gold! Gold!"><h3>1897</h3><p>A Seattle paper prints the word four times. 100,000 people head north.</p></div>
+<div><img src="order.jpg" alt="Engraving of the 1933 executive order poster"><h3>1933</h3><p>Americans are told to hand in their gold by the first of May.</p></div>
+<div><div class="gen">The Times 03/Jan/2009 Chancellor on brink of second bailout for banks</div><h3>2009</h3><p>Someone hides a headline in the first Bitcoin block. Gold goes digital.</p></div>
+<div><img src="coin.jpg" alt="Engraving of a gold twenty dollar coin"><h3>2026</h3><p>A coin called Digital Gold starts paying people in gold.</p></div></div></div></section>
+
+<style>
+.buy{text-align:center}.buy h2{margin-inline:auto}.ca{display:block;width:100%;max-width:860px;margin:28px auto;padding:20px 14px;border:3px double var(--ink);background:none;color:var(--ink);font:700 clamp(14px,2vw,22px)/1.4 Cour,monospace;overflow-wrap:anywhere;cursor:pointer}.ca:hover{background:var(--ink);color:var(--hi)}.buy .acts{justify-content:center}footer{padding:0 max(5vw,18px) 44px}footer p{max-width:900px;margin:0 auto;text-align:center;font-size:16px}footer p+p{margin-top:10px}
+</style>
+<section class="band buy"><div class="in"><h2>Get some before your grandad does</h2><button class="ca" data-ca>6tQQDDusqCNcivQnPKHKifG9wVi2hXb4T1c4LMB2ogg4</button><p>You need a Solana wallet such as Phantom, and a little SOL. Check the contract matches before you buy.</p><div class="acts"><a class="btn" data-buy target="_blank" rel="noopener">Buy on Etchy</a><a class="btn o" href="https://dexscreener.com/solana/6tQQDDusqCNcivQnPKHKifG9wVi2hXb4T1c4LMB2ogg4" target="_blank" rel="noopener">See the chart</a></div></div></section>
+<footer><p>$GOLD is a memecoin. It isn't backed by gold and can't be swapped for gold. Payouts depend on trading and can stop. You can lose everything you put in. Not financial advice.</p><p>GLDx is a tokenized gold fund issued by xStocks, who have nothing to do with this coin. Photographs: US National Archives, Library of Congress, US Army, Harry Burton and the National Numismatic Collection. Public domain.</p></footer>
+<script>{
+const CA='6tQQDDusqCNcivQnPKHKifG9wVi2hXb4T1c4LMB2ogg4',$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$('[data-buy]').forEach(a=>a.href='https://etchy.fun/rune/'+CA);
+$$('[data-ca]').forEach(b=>{const t=b.textContent;b.onclick=async()=>{let ok=1;try{await navigator.clipboard.writeText(CA)}catch{ok=0}b.textContent=ok?'Copied':CA;setTimeout(()=>b.textContent=t,1800)}});
+const v=$('#v'),sb=$('#snd');sb.onclick=()=>{if(v.muted){v.muted=false;v.currentTime=0;v.loop=false;v.play().catch(()=>{});sb.textContent='Mute'}else{v.muted=true;v.loop=true;v.play().catch(()=>{});sb.textContent='Play with sound'}};
+v.onended=()=>{v.muted=true;v.loop=true;v.play().catch(()=>{});sb.textContent='Play again with sound'};
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.autoplay=false;v.pause()}
+// last known figures, shown until the live ones arrive
+let S={at:'2026-12-27T00:17:30Z',live:false,gld:399668296,sat:66083,wal:134,rnd:9,gp:333.35,bp:49532.42,rows:[['2026-12-26T22:46:05Z',57295466,96],['2026-12-26T22:46:05Z',35452,1,1],['2026-12-26T09:19:01Z',57529028,80],['2026-12-26T09:19:01Z',20240,1,1],['2026-12-25T18:47:47Z',69311330,23],['2026-12-25T18:47:47Z',10391,1,1],['2026-12-20T15:17:05Z',60455805,35],['2026-12-20T01:46:50Z',60451988,25],['2026-12-18T01:20:39Z',96492884,4]]};
+const fmt=(d,o)=>new Date(d).toLocaleString('en-GB',o);
+function show(){$('#tot').textContent='$'+Math.floor(S.gld/1e8*S.gp+S.sat/1e8*S.bp).toLocaleString('en-US');$('#gld').textContent=(S.gld/1e8).toFixed(4);$('#btc').textContent=(S.sat/1e8).toFixed(8);$('#wal').textContent=S.wal.toLocaleString('en-US');$('#rnd').textContent=S.rnd;
+$('#when').textContent='Read from Etchy '+fmt(S.at,{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
+$('#led').replaceChildren(...S.rows.map(r=>{const tr=document.createElement('tr');for(const t of [fmt(r[0],{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}),r[3]?(r[1]/1e8).toFixed(8)+' BTC':(r[1]/1e8).toFixed(4)+' GLDx',String(r[2])]){const d=document.createElement('td');d.textContent=t;tr.append(d)}return tr}))}
+show();
+const J=async u=>{const r=await fetch(u);if(!r.ok)throw 0;return r.json()};
+async function live(){
+ try{const {at,rewards:w,gold:a,btc:b}=await J('https://raw.githubusercontent.com/saudweb3/digital-gold/main/payouts.json?t='+Math.floor(Date.now()/3e5));const g=+w.paidUnits,s=+w.btc.paidUnits;if(!(g>=S.gld&&s>=S.sat))throw 0;
+ S={...S,live:true,at,gld:g,sat:s,wal:w.paidWallets+w.btc.paidAddresses,rnd:w.rounds,bp:+w.btcUsd||S.bp,rows:[...a.items.map(x=>[x.createdAt,+x.creditedUnits,x.holders]),...b.items.map(x=>[x.createdAt,+x.creditedUnits,x.holders,1])].sort((x,y)=>new Date(y[0])-new Date(x[0])).slice(0,12)};show()}catch{}
+ try{const d=await J('https://api.dexscreener.com/latest/dex/tokens/Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re');const p=d.pairs.filter(x=>x.baseToken.symbol==='GLDx'&&x.quoteToken.symbol==='USDC').sort((x,y)=>(y.liquidity?.usd||0)-(x.liquidity?.usd||0))[0];if(+p.priceUsd>50){S.gp=+p.priceUsd;show()}}catch{}
+ try{const h=await J('https://mempool.space/api/blocks/tip/height');if(+h>9e5)$('#blk').textContent='Bitcoin block '+(+h).toLocaleString('en-US')}catch{}}
+live();setInterval(()=>document.hidden||live(),300000);
+// engraved lathe work behind the certificate
+const c=$('#gl');function lathe(){const r=c.getBoundingClientRect(),q=Math.min(2,devicePixelRatio||1),W=r.width,H=r.height;c.width=W*q;c.height=H*q;const x=c.getContext('2d');x.scale(q,q);x.strokeStyle='#1b1006';x.lineWidth=.6;
+const ros=(cx,cy,R,n,a,b)=>{for(let k=0;k<n;k++){x.beginPath();for(let i=0;i<=720;i++){const t=i/720*Math.PI*2,p=R*(.3+.7*k/n)*(1+.11*Math.sin(a*t+k*.16)+.05*Math.sin(b*t-k*.12));x[i?'lineTo':'moveTo'](cx+p*Math.cos(t),cy+p*Math.sin(t))}x.stroke()}};
+x.globalAlpha=.30;const R=Math.max(230,Math.min(W*.30,430));ros(0,H*.6,R,22,12,24);ros(W,H*.6,R,22,12,24);x.globalAlpha=.22;
+for(let k=0;k<9;k++){x.beginPath();for(let i=0;i<=W;i+=4)x.lineTo(i,H-16+9*Math.sin(i/21+k*.7)*Math.cos(i/160));x.stroke()}x.globalAlpha=1;x.lineWidth=2;x.strokeRect(8,8,W-16,H-16);x.lineWidth=.8;x.strokeRect(13,13,W-26,H-26)}
+lathe();let to;addEventListener('resize',()=>{clearTimeout(to);to=setTimeout(lathe,150)});document.fonts?.ready.then(lathe);
+}</script></body></html>
