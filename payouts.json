@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02T07:23:30Z",
+  "at": "2027-01-02T14:47:41Z",
   "rewards": {
     "mint": "6tQQDDusqCNcivQnPKHKifG9wVi2hXb4T1c4LMB2ogg4",
     "quoteMint": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
@@ -62,7 +62,7 @@
       "everyHours": 1,
       "holders": 1000,
       "maxHoldingPct": 4,
-      "minPotUnits": "61337563",
+      "minPotUnits": "61455462",
       "pump": {
         "since": "2026-12-14T03:00:00Z",
         "minUsd": 20,
@@ -71,14 +71,14 @@
         "bonusPctPerDay": 10,
         "bonusMaxPct": 50
       },
-      "minPayoutUnits": "14425",
-      "minNewAccountPayoutUnits": "288486",
+      "minPayoutUnits": "14388",
+      "minNewAccountPayoutUnits": "287749",
       "buybackPct": 25,
       "paidIn": "BTC",
       "solanaPct": 86.79,
       "bitcoinPct": 13.21,
       "bitcoinWeight": 2,
-      "minBtcPotUnits": "425238",
+      "minBtcPotUnits": "427147",
       "minBtcPayoutSats": "1000",
       "btcPayoutEveryMinutes": 15,
       "releaseHours": 24,
@@ -95,7 +95,7 @@
       "holdBonusPctPerWeek": 10,
       "holdBonusMaxPct": 50
     },
-    "btcUsd": 47032.57586384765
+    "btcUsd": 46822.39654459695
   },
   "gold": {
     "items": [
